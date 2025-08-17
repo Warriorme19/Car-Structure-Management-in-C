@@ -1,0 +1,47 @@
+//Car Structure Management
+#include <stdio.h>
+#include <math.h>
+
+
+//Writing the Structure
+struct manage {
+	char carname;
+	int rate;
+}
+;
+//Declaring global variable
+struct manage a[5];
+int i;
+
+void input() {
+	a[0].carname='A';
+	a[0].rate=500000;
+
+	a[1].carname='B';
+	a[1].rate=500000;
+	
+	a[2].carname='C';
+	a[2].rate=500000;
+	
+     a[3].carname='D'; 
+     a[3].rate=500000;
+
+	a[4].carname='E';
+	a[4].rate=500000;
+}
+void output (){
+    for (i=0; i<=4; i++){
+        printf("The car name is : %c\n", a[i].carname);
+                printf("The rate of the car is: %d\n", a[i].rate);
+
+        
+    }
+}
+
+
+int main()
+{
+	input();
+	output();
+	return 0;
+}
